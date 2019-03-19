@@ -8,4 +8,5 @@ Welcome to the **openschc** wiki!
 * **Current activity (hackathon preparation, coding)**: https://github.com/openschc/doc/wiki/TODO-and-Work-In-Progress
 
 * Previous informations:
-    [Old code](https://github.com/openschc-attic/doc/wiki/External-Ressources--(Code))
+   [previous wiki](https://github.com/openschc-attic/doc/wiki/)
+    [Previous SCHC code info](https://github.com/openschc-attic/doc/wiki/External-Ressources--(Code))
