@@ -8,4 +8,4 @@
 
 # Post-Hackathon write-up of previous
 
-* [PDF version of the final presentation](https://raw.githubusercontent.com/wiki/openschc/doc/hackathon-presentation-LPWAN.pdf)
+* [PDF version of the final presentation](https://raw.githubusercontent.com/wiki/openschc-attic/doc/hackathon-presentation-LPWAN.pdf)
