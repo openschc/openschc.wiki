@@ -6,3 +6,6 @@ Welcome to the **openschc** wiki!
   * The long term wish is to have a stable codebase for the SCHC protocol (in Python)
 
 * **Current activity (hackathon preparation, coding)**: https://github.com/openschc/doc/wiki/TODO-and-Work-In-Progress
+
+* Previous informations:
+    [Old code](https://github.com/openschc-attic/doc/wiki/External-Ressources--(Code))
