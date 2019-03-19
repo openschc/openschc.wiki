@@ -1,11 +1,10 @@
 # Quick links
 
-| Rememberable link | https://tinyurl.com/lpwan-hackathon103 |
 |-|-|
 | openschc code | https://github.com/openschc/openschc |
-| Draft -hc17 | [schc draft 17](https://raw.githubusercontent.com/wiki/openschc/doc/draft-ietf-lpwan-ipv6-static-context-hc-17-ref.txt) |
-|  Etherpad (live notes) | https://etherpad.tools.ietf.org/p/openschc (not used) |
+| Draft -hc18 | [schc draft 18](https://raw.githubusercontent.com/wiki/openschc/doc/draft-ietf-lpwan-ipv6-static-context-hc-18-ref.txt) |
+|  Etherpad (live notes) | https://etherpad.tools.ietf.org/p/openschc |
 
-# Post-Hackathon write-up of previous
+# Write-up of previous hackathon
 
 * [PDF version of the final presentation](https://raw.githubusercontent.com/wiki/openschc-attic/doc/hackathon-presentation-LPWAN.pdf)
