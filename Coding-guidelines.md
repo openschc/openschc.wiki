@@ -1,5 +1,6 @@
 * Language: the code is in Python, targetting:
-  * micropython (for LoPy-type of devices)
+  * micropython (http://micropython.org/)
+  * the micropython variant for Pycom devices (https://pycom.io/)
   * Python 3 (on server/desktop) 
 
 * Coding Style:
