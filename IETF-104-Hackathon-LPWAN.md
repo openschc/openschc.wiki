@@ -8,4 +8,4 @@
 
 # Write-up of previous hackathon
 
-* [PDF version of the final presentation](https://raw.githubusercontent.com/wiki/openschc-attic/doc/hackathon-presentation-LPWAN.pdf)
+* [PDF version of the final presentation](https://raw.githubusercontent.com/wiki/openschc-attic/doc/wiki/hackathon-presentation-LPWAN.pdf)
