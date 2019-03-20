@@ -7,7 +7,8 @@ Welcome to the **OpenSCHC** wiki!
 
 * **Current activity (hackathon preparation, coding)**:
    * https://github.com/openschc/doc/wiki/IETF-104-Hackathon-LPWAN
+   * direct link to the Etherpad for on-line information exchange at the IETF104 Hackathon: https://etherpad.tools.ietf.org/p/openschc
 
-* Previous informations (for oldtimers):
+* Past documents (for oldtimers looking for historical documentation, code, etc.):
    * [previous wiki](https://github.com/openschc-attic/doc/wiki/)
    * [Previous SCHC code info](https://github.com/openschc-attic/doc/wiki/External-Ressources--(Code))
