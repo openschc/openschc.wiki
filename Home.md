@@ -6,7 +6,6 @@ Welcome to the **OpenSCHC** wiki!
   * The long term wish is to have a stable, open-source, reference codebase for the SCHC protocol (in Python).
 
 * **Current activity (hackathon preparation, coding)**:
-   * https://github.com/openschc/openschc/wiki/IETF-104-Hackathon-LPWAN
    * direct link to the Etherpad for on-line information exchange at the IETF104 Hackathon: https://etherpad.tools.ietf.org/p/openschc
 
 * Past documents (for oldtimers looking for historical documentation, code, etc.):
