@@ -8,6 +8,8 @@ Welcome to the **OpenSCHC** wiki!
 * **Current activity (hackathon preparation, coding)**:
    * direct link to the Etherpad for on-line information exchange at the IETF104 Hackathon: https://etherpad.tools.ietf.org/p/openschc
 
+* Documentation
+  * see the project documentation [here](https://openschc.github.io/openschc/index.html)
 * Past documents (for oldtimers looking for historical documentation, code, etc.):
    * [previous wiki](https://github.com/openschc-attic/doc/wiki/)
    * [Previous SCHC code info](https://github.com/openschc-attic/doc/wiki/External-Ressources--(Code))
